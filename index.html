@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#b94d7c" />
+  <title>LenO Cosmetics | جمالكِ طبيعي، بطريقة LenO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-strip"><span>شحن إلى جميع المحافظات</span><i></i><span>عناية يومية للشعر والبشرة</span><i></i><span>بإدارة د. إيمان رضا</span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="LenO Cosmetics"><img src="logo.jpeg" alt="LenO Cosmetics"></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="القائمة">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">الرئيسية</a>
+      <a href="#collections">الأقسام</a>
+      <a href="#shop">المنتجات</a>
+      <a href="#reviews">التقييمات</a>
+      <a href="#story">من نحن</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" id="searchBtn" aria-label="البحث">⌕</button>
+      <button class="icon-btn" type="button" id="loginBtn" aria-label="دخول الإدارة">⌁</button>
+      <button class="cart-btn" type="button" id="cartBtn"><span>السلة</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">LEN0 COSMETICS · عناية تُشبهكِ</p>
+        <h1>جمالكِ طبيعي…<br><em>بطريقة LenO.</em></h1>
+        <p class="hero-text">منتجات مختارة بعناية للشعر والبشرة والجسم، لأنَّ <strong>تفاصيل صغيرة تصنع فرقًا كبيرًا.</strong></p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#shop">تسوّقي الآن <span>←</span></a>
+          <button class="soft-btn" id="routineBtn">اختاري روتينكِ <span>✦</span></button>
+        </div>
+        <div class="hero-points"><span>تركيبات مختارة</span><span>عناية تليق بروتينكِ</span><span>لمسة أنيقة في كل تفصيلة</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div><div class="petal petal-1"></div><div class="petal petal-2"></div>
+        <div class="hero-frame"><img src="polished-cleanser.png" alt="غسول الوجه من LenO" loading="eager"></div>
+        <div class="hero-mini mini-one"><img src="polished-hair-wax.png" alt="Hair Stick Wax من LenO"></div>
+        <div class="hero-mini mini-two"><img src="polished-moisturizer.png" alt="مرطب البشرة الجافة من LenO"></div>
+        <div class="hero-note"><span>بإدارة</span><b>د. إيمان رضا</b><small>LenO Cosmetics</small></div>
+      </div>
+    </section>
+
+    <section class="trust-row" aria-label="مزايا LenO">
+      <div><b>01</b><span>اختيارات مصممة لروتينكِ</span></div>
+      <div><b>02</b><span>تغليف أنيق وعملي</span></div>
+      <div><b>03</b><span>طلبات سهلة عبر واتساب</span></div>
+      <div><b>04</b><span>مراجعات حقيقية من العملاء</span></div>
+    </section>
+
+    <section class="section collections" id="collections">
+      <div class="section-head">
+        <div><p class="eyebrow">كل ما تحتاجينه في مكان واحد</p><h2>اختاري قسمكِ</h2></div>
+        <a href="#shop" class="text-link">شاهدي كل المنتجات <span>←</span></a>
+      </div>
+      <p class="section-intro">اكتشفي العناية المناسبة لكِ من خلال أقسام مرتبة وواضحة، لتصلي إلى ما تحتاجينه بسهولة.</p>
+      <div class="collection-carousel-wrap"><button class="slide-arrow prev" id="collectionPrev" aria-label="السابق">→</button><div class="collection-grid" id="collectionsGrid"></div><button class="slide-arrow next" id="collectionNext" aria-label="التالي">←</button></div>
+    </section>
+
+    <section class="section best-sellers" id="shop">
+      <div class="section-head">
+        <div><p class="eyebrow">اختيارات LenO</p><h2>منتجات تحبين العودة إليها</h2></div>
+        <div class="filters" id="branchFilters"></div>
+      </div>
+      <div class="shop-toolbar"><label class="search-field"><span>⌕</span><input id="productSearch" placeholder="ابحثي عن منتج أو مكوّن" autocomplete="off"></label><span id="resultsLabel">كل المنتجات</span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div id="emptyProducts" class="empty-state hidden"><b>لا توجد منتجات في هذا القسم حاليًا.</b><span>جربي قسمًا آخر أو أضيفي منتجات من لوحة الإدارة.</span></div>
+    </section>
+
+    <section class="ritual-banner">
+      <div class="ritual-photo"><img src="polished-hair-cream.png" alt="كريم الشعر من LenO" loading="lazy"></div>
+      <div class="ritual-copy"><p class="eyebrow">روتين بسيط، أثر واضح</p><h2>العناية ليست خطوة عابرة،<br>بل لحظة تخصكِ.</h2><p>بين منتجات الشعر والبشرة والإكسسوارات، ستجدين كل ما يجعل روتينكِ ألطف وأسهل.</p><a href="#collections" class="outline-btn">اكتشفي الأقسام <span>←</span></a></div>
+      <div class="ritual-note">care is<br>in the details <span>✦</span></div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-head"><div><p class="eyebrow">آراء عملاء LenO</p><h2>تجاربكم تهمّنا</h2></div><button class="soft-btn" id="openReviewBtn">اكتبي تقييمكِ <span>✦</span></button></div>
+      <p class="section-intro">يمكنكِ مشاركة رأيكِ بعد استلام طلبكِ. تُراجَع التقييمات من فريق LenO قبل ظهورها على الموقع.</p>
+      <div class="review-summary"><div><span>متوسط التقييمات</span><b id="reviewAverage">—</b><small id="reviewCountText">لا توجد تقييمات منشورة بعد</small></div><div class="stars big-stars">★★★★★</div><div class="review-guidance">اختاري المنتج، اكتبي رقم طلبكِ، ثم اتركي تجربتكِ بكل صراحة.</div></div>
+      <div class="review-grid" id="reviewGrid"></div>
+      <div id="emptyReviews" class="empty-state"><b>كوني أول من يشارك تجربته مع LenO.</b><span>بعد الاستلام، استخدمي رقم الطلب لكتابة تقييمكِ.</span></div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="story-copy"><p class="eyebrow">عن LenO Cosmetics</p><h2>تفاصيل صغيرة<br>تصنع فرقًا كبيرًا.</h2><p>LenO علامة عناية تهتم بأن تكون كل تفصيلة، من اختيار المنتج إلى طريقة عرضه وطلبه، أقرب إليكِ وأكثر أناقة.</p><p>بإدارة <b>د. إيمان رضا</b>، نقدّم عناية متوازنة للشعر والبشرة والجسم لتكون جزءًا لطيفًا من يومكِ.</p><a href="#shop" class="primary-btn">تسوّقي المجموعة <span>←</span></a></div>
+      <div class="story-photos"><figure><img src="polished-styling-oil.png" alt="زيت تصفيف LenO"><figcaption>عناية تمنحكِ مساحةً خاصةً بكِ.</figcaption></figure><img src="polished-dark-circles.png" alt="كريم للهالات من LenO"></div>
+    </section>
+
+    <section class="newsletter"><div><p class="eyebrow">LEN0 NOTES</p><h2>وصلكِ أول خبر، وأجمل عرض.</h2><span>رسائل خفيفة عن المنتجات والروتينات والعروض الجديدة.</span></div><form id="newsletterForm"><input type="email" placeholder="اكتبي بريدكِ الإلكتروني" required><button class="primary-btn">اشتركي <span>←</span></button></form></section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><div class="footer-brand-row"><div class="footer-brand-mark" aria-label="LenO Cosmetics"></div><div class="social-links"><a class="social-link" href="https://www.facebook.com/share/1W1hjHGcY6/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a class="social-link instagram" href="https://www.instagram.com/leno_cosmetics?igsh=N3lzeXNvNHdkenB6" target="_blank" rel="noopener" aria-label="Instagram">◎</a></div></div><p>جمالكِ الطبيعي، بطريقة LenO… عنايةٌ أنيقة تُرافق تفاصيل يومكِ.</p></div>
+      <div><h4>تسوّقي</h4><a href="#shop">كل المنتجات</a><a href="#collections">الأقسام</a><a href="#reviews">التقييمات</a></div>
+      <div><h4>لينو</h4><a href="#story">عن LenO</a><a href="#home">الرئيسية</a><a href="#shop">الأكثر طلبًا</a></div>
+      <div><h4>الإدارة</h4><button class="footer-login" id="footerLogin">دخول لوحة التحكم</button><span class="muted">خاص بفريق LenO</span></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> LenO Cosmetics. جميع الحقوق محفوظة.</span><span class="footer-phrase">عنايةٌ رقيقة تُزهر في تفاصيل يومكِ.</span><span class="powered">Powered by <b>Menna Abdelmohsen</b></span></div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات"><div class="drawer-head"><div><p class="eyebrow">LEN0 BAG</p><h3>سلة مشترياتكِ</h3></div><button class="close-btn" data-close="cartDrawer">×</button></div><div id="cartItems" class="cart-items"></div><div class="drawer-footer"><div class="cart-total"><span>الإجمالي</span><b id="cartTotal">0 ج.م</b></div><button class="primary-btn full" id="checkoutBtn">إتمام الطلب على واتساب <span>←</span></button><small>يُنشأ رقم طلب يمكنكِ استخدامه لاحقًا لكتابة تقييمكِ بعد الاستلام.</small></div></aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <dialog class="modal" id="loginModal"><button class="close-btn modal-close" data-close="loginModal">×</button><div class="modal-brand"><img src="logo.jpeg" alt="LenO"></div><p class="eyebrow">للفريق فقط</p><h3>دخول لوحة LenO</h3><p class="modal-sub">استخدمي بيانات الإدارة للوصول إلى المنتجات والأقسام والطلبات والتقييمات.</p><form id="loginForm" class="stack-form"><label>اسم المستخدم<input id="loginUser" autocomplete="username" required placeholder="EmanReda62"></label><label>كلمة المرور<input id="loginPassword" type="password" autocomplete="current-password" required placeholder="••••••••"></label><button class="primary-btn full">تسجيل الدخول <span>←</span></button><p id="loginError" class="form-error"></p></form></dialog>
+
+  <dialog class="modal product-modal" id="productModal"><button class="close-btn modal-close" data-close="productModal">×</button><div id="productModalContent"></div></dialog>
+
+  <dialog class="modal review-modal" id="reviewModal"><button class="close-btn modal-close" data-close="reviewModal">×</button><p class="eyebrow">LEN0 COMMUNITY</p><h3>شاركي تجربتكِ</h3><p class="modal-sub">التقييم متاح للطلبات التي تم تعليمها كمكتملة. سيظهر بعد مراجعة فريق LenO.</p><form id="reviewForm" class="stack-form review-form"><label>رقم الطلب<input name="orderCode" required placeholder="مثال: LENO-2026-1234"></label><label>اسمكِ<input name="customerName" required placeholder="اكتبي الاسم الأول فقط"></label><label>المنتج<select name="productId" id="reviewProductSelect" required></select></label><label>تقييمكِ<div class="rating-input" id="ratingInput"><button type="button" data-rate="1">★</button><button type="button" data-rate="2">★</button><button type="button" data-rate="3">★</button><button type="button" data-rate="4">★</button><button type="button" data-rate="5">★</button></div><input type="hidden" name="rating" value="0" required></label><label>اكتبي رأيكِ<textarea name="comment" rows="4" required placeholder="ما الذي أعجبكِ في المنتج؟"></textarea></label><button class="primary-btn full">إرسال التقييم <span>←</span></button><p id="reviewError" class="form-error"></p></form></dialog>
+
+  <dialog class="modal routine-modal" id="routineModal"><button class="close-btn modal-close" data-close="routineModal">×</button><p class="eyebrow">LEN0 ROUTINE FINDER</p><h3>لنختار لكِ بداية روتينكِ</h3><p class="modal-sub">اختاري اهتمامكِ الأساسي، وسنعرض لكِ القسم الأنسب بسرعة.</p><div id="routineSteps" class="routine-steps"></div></dialog>
+
+  <dialog class="zoom-modal" id="zoomModal"><button class="close-btn modal-close" data-close="zoomModal">×</button><div class="zoom-stage"><img id="zoomImage" src="" alt="صورة المنتج مكبرة"></div><p>حرّكي المؤشر فوق الصورة أو اضغطي عليها للتكبير.</p></dialog>
+
+  <section class="admin-panel hidden" id="adminPanel"><div class="admin-head"><div><p class="eyebrow">LEN0 ADMIN</p><h2>لوحة التحكم</h2><p>أهلًا د. إيمان، من هنا يمكنكِ إدارة المتجر والتقييمات في مكان واحد.</p></div><div class="admin-actions"><button id="exportBtn" class="outline-btn">تصدير نسخة احتياطية</button><button id="logoutBtn" class="danger-link">تسجيل الخروج</button></div></div><div class="admin-tabs"><button class="admin-tab active" data-tab="dashboard">نظرة عامة</button><button class="admin-tab" data-tab="products">المنتجات</button><button class="admin-tab" data-tab="branches">الأقسام</button><button class="admin-tab" data-tab="orders">الطلبات</button><button class="admin-tab" data-tab="reviews">التقييمات</button><button class="admin-tab" data-tab="settings">الإعدادات</button></div><div id="adminContent"></div></section>
+
+  <template id="productTemplate"><article class="product-card"><button class="product-image" type="button" aria-label="عرض المنتج"><img><span class="product-tag"></span><span class="zoom-hint">⌕</span></button><div class="product-info"><div class="product-meta"><span class="branch-name"></span><button class="heart-btn" title="المفضلة" type="button">♡</button></div><h3></h3><p class="product-desc"></p><div class="product-bottom"><b class="product-price"></b><button class="add-btn">أضيفي للسلة <span>+</span></button></div><button class="review-link" type="button">التقييمات والتفاصيل <span>←</span></button></div></article></template>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+  <div class="floating-social" aria-label="تواصل معنا بسرعة">
+    <a class="float-link instagram" href="https://www.instagram.com/leno_cosmetics?igsh=N3lzeXNvNHdkenB6" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+    <a class="float-link" href="https://www.facebook.com/share/1W1hjHGcY6/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+  </div>
+</body>
+</html>

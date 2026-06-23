@@ -1,0 +1,1 @@
+This backup intentionally has no assets folder. All image files are in the same top-level folder as index.html. Upload/copy the whole folder to GitHub Desktop as-is. Do not move files into another folder.
